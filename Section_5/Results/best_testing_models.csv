@@ -1,0 +1,5 @@
+Metric,Best Observed Model,Result
+MAE,Random Forest,49.326088200475176
+MSE,Poisson Regression,58710.152121674706
+RMSE,Poisson Regression,242.30177903117985
+R²,Poisson Regression,0.11687795196354156
