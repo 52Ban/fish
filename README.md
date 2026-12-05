@@ -30,6 +30,7 @@ Results are saved in `MyDrive/Fish_data/`:
 - `EDA_Figures/` and `Model_Figures/` – generated figures.
 - `Experimental_Results/` – experimental setup outputs.
 - `Section_5/` – evaluation results, figures and optimised model.
+- 'FW_Fish_Counts/' - this is the dataset table used in the model but was zip file as it was too large otherwise 
 
 ## Data attribution
 
